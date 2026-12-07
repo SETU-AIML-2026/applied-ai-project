@@ -6,3 +6,4 @@ auth: 1
 labStepsAutoNumber: true
 lightboxpdf: true
 llm: 2
+slack: https://setu-aiml-sw-eng.slack.com/archives/C0BUUUJ25JR
